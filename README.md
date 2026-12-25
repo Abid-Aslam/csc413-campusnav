@@ -1,6 +1,6 @@
 # CampusNav: Smart Route Finder Around IoBM, Karachi
 
-**Live demo:** TODO add the Streamlit link  |  **Demo video:** TODO add the video link
+**Live demo:** https://campusnav-iobm.streamlit.app  |  **Demo video:** TODO add the video link
 
 CampusNav finds the quickest drive between two places around the Institute of Business Management
 in Korangi, Karachi. It runs our own BFS, DFS, Uniform-Cost Search, A* and bidirectional search on a
