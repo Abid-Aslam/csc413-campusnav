@@ -1,0 +1,21 @@
+{
+  "nodes": 5038,
+  "edges": 14538,
+  "road_km": 911.189717,
+  "road_types": {
+    "residential": 11468,
+    "tertiary": 2144,
+    "secondary": 446,
+    "unclassified": 279,
+    "primary": 201
+  },
+  "observations": 12000,
+  "chosen_degree": 2,
+  "max_speed_kmh": 36.49093523414215,
+  "mean_speed_kmh": 14.038847669054707,
+  "floored_edges_pct": 0.0,
+  "pairs": 200,
+  "seed": 413,
+  "python": "3.13.2",
+  "machine": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+}

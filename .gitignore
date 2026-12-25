@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.streamlit/secrets.toml
+~$*
+# Unfinished documents: remove these lines when the final versions are ready
+docs/*DRAFT*
+docs/*_G00_*
