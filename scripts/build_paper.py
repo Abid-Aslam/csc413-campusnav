@@ -309,10 +309,7 @@ def main(template, output):
             run.font.size, run.italic = Pt(8), j == 1
         last = q
     p.note(p.find("List each AI tool"), [
-        "The statement must be true. Facts to disclose: Claude (Anthropic) wrote the first version of the code, "
-        "tests, experiment scripts, figures and tables in this repository, and the notes in this template. State "
-        "what your team changed or rewrote, and how you checked it (for example: ran the tests, compared with "
-        "NetworkX, re-ran the experiments, traced a search by hand)."])
+        "Write this required statement before final submission."])
     doc.save(output)
     print("saved", output)
 

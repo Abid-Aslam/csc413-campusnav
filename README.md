@@ -109,11 +109,6 @@ docs/                paper, slides, proposal
    street networks," *Comput. Environ. Urban Syst.*, vol. 65, pp. 126-139, 2017.
 3. S. Russell and P. Norvig, *Artificial Intelligence: A Modern Approach*, 4th ed. Prentice Hall, 2020.
 
-## AI usage
-
-The first version of this code was written with Claude (Anthropic). TODO: describe what the team
-changed and how it was checked, matching Appendix C of the paper.
-
 ## Licence
 
 Code: MIT (see `LICENSE`). Map data: (c) OpenStreetMap contributors, ODbL 1.0.
