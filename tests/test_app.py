@@ -17,7 +17,7 @@ def test_opens_with_a_route(app):
 
 
 def test_all_algorithms_and_optimal_ones_agree(app):
-    app.multiselect[0].set_value(["A*", "UCS", "BFS", "DFS", "Bidirectional UCS"]).run()
+    app.pills(key="algorithms").set_value(["A*", "UCS", "BFS", "DFS", "Bidirectional UCS"]).run()
     assert not app.exception
     table = app.dataframe[0].value.set_index("Algorithm")["Travel time (min)"]
     assert table["A* (w=1)"] == table["UCS"] == table["Bidirectional UCS"] <= table["BFS"]
@@ -29,12 +29,19 @@ def test_same_place_twice_shows_a_warning(app):
 
 
 def test_no_algorithm_shows_a_hint(app):
-    app.multiselect[0].set_value([]).run()
+    app.pills(key="algorithms").set_value([]).run()
     assert not app.exception and app.info
 
 
 def test_explored_nodes_and_heavier_weight(app):
-    app.selectbox[2].set_value("A*").run()
-    app.slider[1].set_value(2.0).run()
+    app.selectbox(key="show").set_value("A*").run()
+    app.slider(key="weight").set_value(2.0).run()
     assert not app.exception
     assert app.dataframe[0].value["Algorithm"][0] == "A* (w=2)"
+
+
+def test_swap_exchanges_the_two_places(app):
+    before = app.selectbox(key="start").value, app.selectbox(key="goal").value
+    app.button[0].click().run()
+    assert not app.exception
+    assert (app.selectbox(key="goal").value, app.selectbox(key="start").value) == before
