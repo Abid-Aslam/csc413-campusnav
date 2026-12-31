@@ -33,7 +33,7 @@ MODELS = table("models", [("Model", "model", 0, 1), ("RMSE (s)", "rmse", 2, 1),
 
 TEXT = f"""# CampusNav: Smart Route Finder Around IoBM, Karachi
 
-**Live demo:** https://campusnav-iobm.streamlit.app  |  **Demo video:** TODO add the video link
+**Live demo:** https://campusnav-iobm.streamlit.app  |  **Demo video:** to be added
 
 CampusNav finds the quickest drive between two places around the Institute of Business Management
 in Korangi, Karachi. It runs our own BFS, DFS, Uniform-Cost Search, A* and bidirectional search on a
@@ -46,8 +46,8 @@ road is a travel time predicted by a regression model from its length, road type
 
 | Member | Student ID | Role |
 |---|---|---|
-| Muhammad Abid (leader) | 20251-38125 | TODO |
-| Mayuri | 20241-35853 | TODO |
+| Muhammad Abid (leader) | 20251-38125 | UCS, A*, weighted A*, app, search experiments |
+| Mayuri | 20241-35853 | BFS, DFS, bidirectional UCS, simulator, regression |
 
 ## Install and run
 

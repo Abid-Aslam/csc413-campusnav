@@ -5,6 +5,4 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 ~$*
-# Unfinished documents: remove these lines when the final versions are ready
 docs/*DRAFT*
-docs/*_G02_*
